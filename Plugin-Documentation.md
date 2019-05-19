@@ -1,8 +1,5 @@
 **Description:**
-This Magento 2 plugin will fix SEO duplicate content issue by adding a new meta tag in <head> section of those CMS pages which are published on multiple store views. The newly added meta tag would be of following structure.
-
-<link rel="alternate" hreflang="[store-language-variable]" href="[base-url][page-identifier]" />
-
+This Magento 2 plugin will fix SEO duplicate content issue by adding a new meta tag in <head> section of those CMS pages which are published on multiple store views. 
 
 **Installation:**
 Drop the App directory to your magento 2 root directory
